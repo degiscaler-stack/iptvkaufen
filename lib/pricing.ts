@@ -283,6 +283,10 @@ export const PAYMENT_METHODS_SUPPORTING =
 export const PAYMENT_METHODS_NO_DATA_ON_SITE =
   "Keine Zahlungsdaten werden direkt auf dieser Website eingegeben.";
 
+export const PAYMENT_PRIVACY_HEADING = "Ihre Zahlungsdaten bleiben geschützt";
+export const PAYMENT_PRIVACY_TEXT =
+  "Wir speichern Ihre vollständigen Kartendaten nicht. Ihre Zahlung wird sicher über unseren Zahlungsanbieter abgewickelt. Ihre Kartendaten werden von uns nach der Zahlung nicht aufbewahrt.";
+
 export const ORDER_PROCESS_HEADING = "So funktioniert Ihre Bestellung";
 
 export const ORDER_PROCESS_STEPS = [

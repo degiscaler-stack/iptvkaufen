@@ -43,6 +43,7 @@ const sections: LegalSection[] = [
     paragraphs: [
       "Bei einer Bestellung können Daten zur gewählten Laufzeit, zum Status der Zahlung, zur Aktivierung und zur Bereitstellung des Zugangs verarbeitet werden.",
       "Zahlungsinformationen werden, soweit externe Zahlungsdienste eingesetzt werden, durch den jeweiligen Zahlungsanbieter nach dessen Datenschutzregeln verarbeitet. iptvkaufenX speichert keine vollständigen Zahlungsdaten wie vollständige Kartennummern.",
+      "Ihre Zahlungsdaten bleiben geschützt: Wir speichern Ihre vollständigen Kartendaten nicht. Ihre Zahlung wird sicher über unseren Zahlungsanbieter abgewickelt. Ihre Kartendaten werden von uns nach der Zahlung nicht aufbewahrt.",
     ],
   },
   {

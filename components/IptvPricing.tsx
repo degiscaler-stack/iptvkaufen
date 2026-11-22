@@ -33,6 +33,8 @@ import {
   ORDER_PROCESS_STEPS,
   PAYMENT_METHODS_HEADING,
   PAYMENT_METHODS_NO_DATA_ON_SITE,
+  PAYMENT_PRIVACY_HEADING,
+  PAYMENT_PRIVACY_TEXT,
   PAYMENT_METHODS_PRIMARY,
   PAYMENT_METHODS_SUPPORTING,
   PRICE_COMPARISON_NOTE,
@@ -476,6 +478,14 @@ export default function IptvPricing() {
           <p className="mt-2 text-[12px] leading-5 text-[#F5F5F5]/62 sm:text-[13px]">
             {PAYMENT_METHODS_NO_DATA_ON_SITE}
           </p>
+          <div className="mx-auto mt-3 max-w-[640px] border-t border-[#A6FF00]/15 pt-3">
+            <p className="text-[13px] font-semibold leading-5 text-[#F5F5F5]/92 sm:text-[14px]">
+              {PAYMENT_PRIVACY_HEADING}
+            </p>
+            <p className="mt-1 text-[12px] leading-5 text-[#F5F5F5]/78 sm:text-[13px] sm:leading-6">
+              {PAYMENT_PRIVACY_TEXT}
+            </p>
+          </div>
         </div>
 
         <div className="mx-auto mt-6 max-w-[920px] rounded-[20px] border border-[#1F1F1F]/90 bg-[#090909]/55 p-4 sm:mt-8 sm:p-5">
