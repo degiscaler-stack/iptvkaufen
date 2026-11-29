@@ -22,6 +22,8 @@ function fetchMarketRef(conversationId: string): Promise<string | null> {
     .then((body: { mk?: unknown } | null) => (typeof body?.mk === "string" ? body.mk : null))
     .catch(() => null);
   cache = { id: conversationId, at: Date.now(), token };
+  // A failed or empty answer must never be cached: the next request asks again.
+  void token.then((mk) => { if (!mk && cache && cache.token === token) cache = null; });
   return token;
 }
 
@@ -40,5 +42,16 @@ export function installMarketHandshake(getConversationId: () => string | null): 
     });
   };
   window.addEventListener("message", onMessage);
-  return () => window.removeEventListener("message", onMessage);
+  // Warm the reference as soon as the visitor has a conversation, so the answer is instant when the checkout tab asks.
+  let warmed: string | null = null;
+  const warm = window.setInterval(() => {
+    const id = getConversationId();
+    if (!id || warmed === id) return;
+    warmed = id;
+    void fetchMarketRef(id).then((mk) => { if (!mk && warmed === id) warmed = null; });
+  }, 3000);
+  return () => {
+    window.removeEventListener("message", onMessage);
+    window.clearInterval(warm);
+  };
 }
