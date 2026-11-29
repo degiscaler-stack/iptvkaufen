@@ -1,5 +1,6 @@
 "use client";
 
+import { installMarketHandshake } from "@/lib/market-handshake";
 import {
   memo,
   useCallback,
@@ -202,7 +203,7 @@ function MessageBody({
               key={`${part.href}-${index}`}
               href={href}
               target="_blank"
-              rel="noopener noreferrer"
+              rel={isCheckoutUrl(href) ? "opener" : "noopener noreferrer"}
               onClick={trackCheckout ? () => onCheckoutLinkClick?.(href) : undefined}
             >
               {part.value}
@@ -528,6 +529,7 @@ export default function SupportChatWidget() {
   const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
   const conversationIdRef = useRef<string | null>(null);
+  useEffect(() => installMarketHandshake(() => conversationIdRef.current), []);
   const ownerRef = useRef<"AI" | "HUMAN" | string>("AI");
   const openRef = useRef(false);
   const messagesRef = useRef(messages);
