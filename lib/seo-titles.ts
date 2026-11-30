@@ -1,7 +1,7 @@
 import type { BlogCategory } from "@/lib/blog/types";
 
 export const SEO_TITLES = {
-  home: "IPTV kaufen in Deutschland – Pakete & Support | iptvkaufenX",
+  home: "IPTV Kaufen | 22.000+ Sender & 1 Monat Gratis",
   siteDefault: "IPTV Kaufen Deutschland: Premium IPTV | iptvkaufenX",
   blog: "IPTV Blog: Ratgeber & Guides (2026) | iptvkaufenX",
   preise: "IPTV Preise: Pakete ab 9,99 € | iptvkaufenX",
