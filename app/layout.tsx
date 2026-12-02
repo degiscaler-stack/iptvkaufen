@@ -60,9 +60,9 @@ export default function RootLayout({
         <AcquisitionVisit />
         <Script id="statcounter-config" strategy="beforeInteractive">
           {`
-            var sc_project=13361833;
+            var sc_project=13379029;
             var sc_invisible=1;
-            var sc_security="39e6e024";
+            var sc_security="fa2beb56";
           `}
         </Script>
         {/* Statcounter tracks URL/title changes itself; do not send duplicate route pageviews. */}
@@ -77,7 +77,7 @@ export default function RootLayout({
             <a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank" rel="noopener noreferrer">
               <img
                 className="statcounter"
-                src="https://c.statcounter.com/13361833/0/39e6e024/1/"
+                src="https://c.statcounter.com/13379029/0/fa2beb56/1/"
                 alt="Web Analytics Made Easy - Statcounter"
                 referrerPolicy="no-referrer-when-downgrade"
               />
