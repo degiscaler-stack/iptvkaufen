@@ -8,6 +8,13 @@ const securityHeaders = [
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
 ];
 
+const adminHeaders = [
+  { key: "Cache-Control", value: "private, no-store, max-age=0" },
+  { key: "X-Robots-Tag", value: "noindex, nofollow" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "Referrer-Policy", value: "no-referrer" },
+];
+
 const nextConfig = {
   poweredByHeader: false,
   images: {
@@ -39,6 +46,9 @@ const nextConfig = {
         source: "/:path*",
         headers: securityHeaders,
       },
+      // Private administration area: never cached, framed or indexed.
+      { source: "/admin", headers: adminHeaders },
+      { source: "/admin/:path*", headers: adminHeaders },
       {
         source: "/images/:path*",
         headers: [{ key: "Cache-Control", value: staticAssetCacheControl }],

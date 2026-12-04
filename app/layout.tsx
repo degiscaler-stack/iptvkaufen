@@ -6,6 +6,7 @@ import DeferredRecentPurchaseNotification from "@/components/DeferredRecentPurch
 import Footer from "@/components/Footer";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import Header from "@/components/Header";
+import PublicOnly from "@/components/PublicOnly";
 import SupportChatWidget from "@/components/SupportChatWidget";
 import WhatsAppFloatButton from "@/components/WhatsAppFloatButton";
 import { SEO_TITLES } from "@/lib/seo-titles";
@@ -50,40 +51,44 @@ export default function RootLayout({
   return (
     <html lang="de" className={inter.variable}>
       <body className={inter.className}>
-        <GoogleAnalytics />
-        <Header />
+        <PublicOnly>
+          <GoogleAnalytics />
+          <Header />
+        </PublicOnly>
         {children}
-        <Footer />
-        <DeferredRecentPurchaseNotification />
-        <WhatsAppFloatButton />
-        <SupportChatWidget />
-        <AcquisitionVisit />
-        <Script id="statcounter-config" strategy="beforeInteractive">
-          {`
-            var sc_project=13379029;
-            var sc_invisible=1;
-            var sc_security="fa2beb56";
-          `}
-        </Script>
-        {/* Statcounter tracks URL/title changes itself; do not send duplicate route pageviews. */}
-        <Script
-          id="statcounter-counter"
-          src="https://www.statcounter.com/counter/counter.js"
-          strategy="afterInteractive"
-          async
-        />
-        <noscript>
-          <div className="statcounter">
-            <a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank" rel="noopener noreferrer">
-              <img
-                className="statcounter"
-                src="https://c.statcounter.com/13379029/0/fa2beb56/1/"
-                alt="Web Analytics Made Easy - Statcounter"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </a>
-          </div>
-        </noscript>
+        <PublicOnly>
+          <Footer />
+          <DeferredRecentPurchaseNotification />
+          <WhatsAppFloatButton />
+          <SupportChatWidget />
+          <AcquisitionVisit />
+          <Script id="statcounter-config" strategy="beforeInteractive">
+            {`
+              var sc_project=13379029;
+              var sc_invisible=1;
+              var sc_security="fa2beb56";
+            `}
+          </Script>
+          {/* Statcounter tracks URL/title changes itself; do not send duplicate route pageviews. */}
+          <Script
+            id="statcounter-counter"
+            src="https://www.statcounter.com/counter/counter.js"
+            strategy="afterInteractive"
+            async
+          />
+          <noscript>
+            <div className="statcounter">
+              <a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank" rel="noopener noreferrer">
+                <img
+                  className="statcounter"
+                  src="https://c.statcounter.com/13379029/0/fa2beb56/1/"
+                  alt="Web Analytics Made Easy - Statcounter"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </a>
+            </div>
+          </noscript>
+        </PublicOnly>
       </body>
     </html>
   );
