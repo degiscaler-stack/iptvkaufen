@@ -29,7 +29,7 @@ const sections: LegalSection[] = [
   {
     title: "Support",
     paragraphs: [
-      "Bei Fragen zu Bestellung, Aktivierung, Einrichtung oder Nutzung erreichen Sie uns digital. Unser internationaler WhatsApp-Support ist auf Deutsch unter +44 7832 620735 erreichbar.",
+      "Bei Fragen zu Bestellung, Aktivierung, Einrichtung oder Nutzung erreichen Sie uns digital. Unser internationaler WhatsApp-Support ist auf Deutsch unter +212 704 972 131 erreichbar.",
       "Per E-Mail wenden Sie sich an support@iptvkaufenx.de oder contact@iptvkaufenx.de. Formular, weitere Kontaktwege und Hinweise finden Sie auf der Seite [Kontakt](/kontakt).",
     ],
   },
