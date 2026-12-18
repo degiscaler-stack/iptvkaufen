@@ -1,7 +1,7 @@
-export const WHATSAPP_CHAT_URL = "https://wa.me/212704972131";
-export const WHATSAPP_PHONE_DISPLAY = "+212 704 972 131";
-export const WHATSAPP_PHONE_E164 = "212704972131";
-export const PHONE_TEL_HREF = "tel:+212704972131";
+export const WHATSAPP_CHAT_URL = "https://wa.me/447366529108";
+export const WHATSAPP_PHONE_DISPLAY = "+44 7366 529108";
+export const WHATSAPP_PHONE_E164 = "447366529108";
+export const PHONE_TEL_HREF = "tel:+447366529108";
 export const WHATSAPP_SUPPORT_LABEL = "Internationaler WhatsApp-Support auf Deutsch";
 
 export const WHATSAPP_MESSAGES = {
