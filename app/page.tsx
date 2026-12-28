@@ -35,7 +35,7 @@ const CustomerReviews = dynamic(() => import("@/components/CustomerReviews"));
 const MobileStickyPurchaseBar = dynamic(() => import("@/components/MobileStickyPurchaseBar"));
 
 const seoDescription =
-  "IPTV Kaufen in Deutschland: 22.000+ Sender, 120.000+ Filme & Serien in HD/4K. Ab 9,99 € mit 1 Gratismonat. 24-Stunden-Test für 3 €.";
+  "IPTV Kaufen in Deutschland: 58.000+ Sender, 190.000+ Filme & 51.000+ Serien in HD/4K. Ab 9,99 € mit 1 Gratismonat. 24-Stunden-Test für 3 €.";
 
 const HOME_OG_IMAGE = "/images/iptv-kaufen-premium-streaming-deutschland.webp";
 
